@@ -1,17 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Submit Your Song</title>
+<style>
+body{background:black;color:white;text-align:center;font-family:Arial}
+button{background:purple;color:white;padding:15px;margin:5px;border-radius:20px;font-size:18px;border:none}
+input{padding:10px;margin:5px;border-radius:20px}
+h1{color:purple}
+</style>
+</head>
+<body>
 <h1>Submit Your Song</h1>
 <p>First Artist Wanted. Your song here on Grooves Hub.</p>
 
-<input id="artist" placeholder="Artist name">
-<input id="song" placeholder="Song title">
-<input id="genre" placeholder="Genre, example Arbantone">
-<input id="ig" placeholder="Instagram @username">
+<input id="artist" placeholder="Artist name"><br>
+<input id="song" placeholder="Song title"><br>
+<input id="genre" placeholder="Genre"><br>
+<input id="ig" placeholder="Instagram @username"><br>
 
 <label>
-  <input type="checkbox" id="confirm">
-  This is my own song, Grooves Hub can post it public
-</label>
+<input type="checkbox" id="confirm">
+This is my own song
+</label><br>
 
-<button onclick="sendSong()">Send on WhatsApp</button>
+<button onclick="sendSong()">Send on WhatsApp</button><br>
+<a href="index.html"><button>Back Home</button></a>
 
 <script>
 function sendSong() {
@@ -24,7 +37,9 @@ function sendSong() {
     '\nSong: ' + document.getElementById('song').value +
     '\nGenre: ' + document.getElementById('genre').value +
     '\nInstagram: ' + document.getElementById('ig').value +
-    '\nI confirm this is my own song. I will attach the mp3 and cover photo here.';
-  window.open('https://wa.me/254714511487text=' + encodeURIComponent(text));
+    '\nI will attach the mp3 and cover photo here.';
+  window.open('https://wa.me/254XXXXXXXXX?text=' + encodeURIComponent(text));
 }
 </script>
+</body>
+</html>
