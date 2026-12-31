@@ -1,1 +1,30 @@
+<h1>Submit Your Song</h1>
+<p>First Artist Wanted. Your song here on Grooves Hub.</p>
 
+<input id="artist" placeholder="Artist name">
+<input id="song" placeholder="Song title">
+<input id="genre" placeholder="Genre, example Arbantone">
+<input id="ig" placeholder="Instagram @username">
+
+<label>
+  <input type="checkbox" id="confirm">
+  This is my own song, Grooves Hub can post it public
+</label>
+
+<button onclick="sendSong()">Send on WhatsApp</button>
+
+<script>
+function sendSong() {
+  if (!document.getElementById('confirm').checked) {
+    alert('Confirm it is your own song first');
+    return;
+  }
+  let text = 'Hi Grooves Hub, I want to submit my song' +
+    '\nArtist: ' + document.getElementById('artist').value +
+    '\nSong: ' + document.getElementById('song').value +
+    '\nGenre: ' + document.getElementById('genre').value +
+    '\nInstagram: ' + document.getElementById('ig').value +
+    '\nI confirm this is my own song. I will attach the mp3 and cover photo here.';
+  window.open('https://wa.me/254XXXXXXXXX?text=' + encodeURIComponent(text));
+}
+</script>
